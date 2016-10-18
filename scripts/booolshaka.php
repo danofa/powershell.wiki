@@ -1,0 +1,5 @@
+<?php
+
+strtoupper("blablabla");
+
+
